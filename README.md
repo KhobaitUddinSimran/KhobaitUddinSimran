@@ -20,7 +20,6 @@ K. U. Simran, L. A. Burhanuddin, T. S. Saad, M. H. Rosle, N. N. S. Nidzam. “Pr
 | --- | --- | --- |
 | [diesel-pdm-fsm](https://github.com/KhobaitUddinSimran/diesel-pdm-fsm) | Official SOMET 2026 heavy-diesel predictive-maintenance and six-state temporal debouncing FSM paper repository. | Python |
 | [YSMAI-HVAC-Monitoring](https://github.com/KhobaitUddinSimran/YSMAI-HVAC-Monitoring) | Synthetic-input HVAC condition-monitoring and fault-detection simulation prototype with ML and a six-state FSM. | Python, Flask, scikit-learn |
-| [TaskNote](https://github.com/KhobaitUddinSimran/TaskNote) | Kotlin/Ktor task-management REST API with PostgreSQL persistence and a Dockerfile; prototype without authentication. | Kotlin, Ktor, Docker |
 | [DcDM](https://github.com/KhobaitUddinSimran/DcDM) | Android/Kotlin microphone-based deepfake-detection prototype with a remote Gradio API client and demo fallback. | Kotlin, Jetpack Compose |
 
 ## Technical Stack
