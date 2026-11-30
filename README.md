@@ -1,45 +1,30 @@
-# ➢➢ About Me  
+# Khobait Uddin Simran
 
-Hi, I'm **Khubaib Uddin**!  
+**B.Sc. Computer Science (Software Engineering), MJIIT, Universiti Teknologi Malaysia (UTM)**
 
-##  Android Developer & Research Assistant and Learning AI/ML  
--  Crafting innovative apps like **Deepfake Call Detector**
+## Research & Engineering Focus
 
+Applied AI & ML Systems · Predictive Maintenance & Cyber-Physical Systems · Trustworthy LLM Verification · Backend & Mobile Systems Engineering
 
-## 🎓 Education & Leadership  
--  3rd Year Student,Bachelors of Software Engineering, Malaysia Japan International Institute of Technology, Univerisit Teknologi Malaysia.
+## Verified Links
 
+[Published Paper (1st author, SOMET 2026 / IOS Press)](https://doi.org/10.3233/FAIA260763) · [ORCID](https://orcid.org/0009-0008-8591-6160) · [Google Scholar](https://scholar.google.com/citations?user=t-MxFpgAAAAJ&hl=en) · [LinkedIn](https://linkedin.com/in/KhobaitUddinSimran)
 
-##  Skills  
-- **Languages and Libraries :** [Python, Kotlin, C++, Java] -- [Pandas, Numpy, Jetpack Compose]
-- **Mobile Development:** Android, Multiplatform Apps
-- **Backend Development:** Ktor (API & server)  
-- **Networking:** Cisco Packet Tracer  
+## Selected Publication
 
-## 🛠 Key Projects  
-- **Deepfake Call Detector**: Detects deepfake audio using Kotlin & Ktor.  
-- **Smart Cyber Guardian**: AI-driven digital identity system.  
+K. U. Simran, L. A. Burhanuddin, T. S. Saad, M. H. Rosle, N. N. S. Nidzam. “Predictive Maintenance for Heavy Diesel Machinery Using Machine Learning Model and Debouncing Finite State Machines.” *Frontiers in Artificial Intelligence and Applications*, Vol. 430 (SOMET 2026), IOS Press. DOI: [10.3233/FAIA260763](https://doi.org/10.3233/FAIA260763).
 
-## 🌐 Goals  
--  Master Kotlin Multiplatform for Android, iOS, and web apps.  
--  Advance in AI research, Android development, and networking.  
+## Featured Repositories
 
-##  Fun Facts  
--  Tech enthusiast exploring trends.  
--  Preparing for leadership roles in sports and tech communities.  
+| Repository | Summary | Stack |
+| --- | --- | --- |
+| [diesel-pdm-fsm](https://github.com/KhobaitUddinSimran/diesel-pdm-fsm) | Official SOMET 2026 heavy-diesel predictive-maintenance and six-state temporal debouncing FSM paper repository. | Python |
+| [YSMAI-HVAC-Monitoring](https://github.com/KhobaitUddinSimran/YSMAI-HVAC-Monitoring) | Synthetic-input HVAC condition-monitoring and fault-detection simulation prototype with ML and a six-state FSM. | Python, Flask, scikit-learn |
+| [TaskNote](https://github.com/KhobaitUddinSimran/TaskNote) | Kotlin/Ktor task-management REST API with PostgreSQL persistence and a Dockerfile; prototype without authentication. | Kotlin, Ktor, Docker |
+| [DcDM](https://github.com/KhobaitUddinSimran/DcDM) | Android/Kotlin microphone-based deepfake-detection prototype with a remote Gradio API client and demo fallback. | Kotlin, Jetpack Compose |
 
+## Technical Stack
 
-
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/khubaibuddin) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/khubaib_bbbb) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/KhobaitUddinSimran) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/22827963/khubaib-uddin-simran) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@Khubaibb-2027) 
-
-# 💻 Tech Stack:
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Insomnia](https://img.shields.io/badge/Insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE)
-
-##  GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=KhobaitUddinSimran&theme=radical&no-frame=true&no-bg=true&margin-w=4)
-
----
-[![](https://visitcount.itsvg.in/api?id=KhobaitUddinSimran&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **ML & Research:** Python, PyTorch, scikit-learn, Hugging Face, ONNX, Experimental Evaluation
+- **Systems & Backend:** Kotlin, Ktor, TypeScript, Flask/REST APIs, PostgreSQL, Docker, Firebase
+- **Cloud & Mobile:** AWS, Android / Jetpack Compose, Kotlin Multiplatform
